@@ -125,24 +125,6 @@ Bank‑level security standards implemented:
 
 ------------------------------------------------------------------------
 
-## 🏗️ Project Structure
-
-    Pluxee/
-    ├── Modules/            # VIPER modules per feature
-    │   ├── Login/
-    │   ├── Home/
-    │   ├── Promotions/
-    │   ├── QRPayment/
-    │   ├── Balance/
-    │   ├── Transfers/
-    │   └── Stores/
-    ├── Networking/         # OAuth2, API client, SSL pinning
-    ├── Common/             # Shared components
-    ├── Resources/          # Assets, localization
-    └── Config/             # Multi-country settings, Remote Config
-
-------------------------------------------------------------------------
-
 ## 📱 App Store (Colombia)
 
 https://apps.apple.com/co/app/pluxee-colombia/id1621137101
